@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 774" width="1200" height="774" role="img" aria-label="System layered architecture">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="#444"/></marker></defs>
+<rect width="1200" height="774" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="90" y="30" width="1020" height="100" fill="#f5f5f5" stroke="#444" stroke-width="1.5"/>
+<text x="60" y="88.0" font-size="22" font-weight="700" fill="#222" text-anchor="middle">06</text>
+<text x="114" y="58" font-size="16" font-weight="700" fill="#111">Presentation Layer</text>
+<text x="114" y="80" font-size="13" fill="#444">Web dashboard: live status, alerts, event history, administrator notifications and remote control</text>
+<rect x="114" y="92" width="105" height="26" fill="#ffffff" stroke="#888"/>
+<text x="126" y="110" font-size="12.5" fill="#222">Live status</text>
+<rect x="231.4" y="92" width="68" height="26" fill="#ffffff" stroke="#888"/>
+<text x="243.4" y="110" font-size="12.5" fill="#222">Alerts</text>
+<rect x="311.8" y="92" width="120" height="26" fill="#ffffff" stroke="#888"/>
+<text x="323.8" y="110" font-size="12.5" fill="#222">Admin control</text>
+<rect x="90" y="154" width="1020" height="100" fill="#f5f5f5" stroke="#444" stroke-width="1.5"/>
+<text x="60" y="212.0" font-size="22" font-weight="700" fill="#222" text-anchor="middle">05</text>
+<text x="114" y="182" font-size="16" font-weight="700" fill="#111">Communication and Cloud Layer</text>
+<text x="114" y="204" font-size="13" fill="#444">Wi-Fi link through the NodeMCU module to the backend service, data storage and notification service</text>
+<rect x="114" y="216" width="135" height="26" fill="#ffffff" stroke="#888"/>
+<text x="126" y="234" font-size="12.5" fill="#222">Wi-Fi (NodeMCU)</text>
+<rect x="261.0" y="216" width="172" height="26" fill="#ffffff" stroke="#888"/>
+<text x="273.0" y="234" font-size="12.5" fill="#222">REST / WebSocket API</text>
+<rect x="445.0" y="216" width="113" height="26" fill="#ffffff" stroke="#888"/>
+<text x="457.0" y="234" font-size="12.5" fill="#222">Data storage</text>
+<rect x="569.8" y="216" width="120" height="26" fill="#ffffff" stroke="#888"/>
+<text x="581.8" y="234" font-size="12.5" fill="#222">Notifications</text>
+<rect x="90" y="278" width="1020" height="100" fill="#f5f5f5" stroke="#444" stroke-width="1.5"/>
+<text x="60" y="336.0" font-size="22" font-weight="700" fill="#222" text-anchor="middle">04</text>
+<text x="114" y="306" font-size="16" font-weight="700" fill="#111">Action Layer</text>
+<text x="114" y="328" font-size="13" fill="#444">Local responses applied by the controller according to the severity rating</text>
+<rect x="114" y="340" width="113" height="26" fill="#ffffff" stroke="#888"/>
+<text x="126" y="358" font-size="12.5" fill="#222">Buzzer alert</text>
+<rect x="238.8" y="340" width="172" height="26" fill="#ffffff" stroke="#888"/>
+<text x="250.8" y="358" font-size="12.5" fill="#222">L298N speed limiting</text>
+<rect x="422.8" y="340" width="165" height="26" fill="#ffffff" stroke="#888"/>
+<text x="434.8" y="358" font-size="12.5" fill="#222">Servo lock / unlock</text>
+<rect x="90" y="402" width="1020" height="100" fill="#f5f5f5" stroke="#444" stroke-width="1.5"/>
+<text x="60" y="460.0" font-size="22" font-weight="700" fill="#222" text-anchor="middle">03</text>
+<text x="114" y="430" font-size="16" font-weight="700" fill="#111">Decision and AI Layer</text>
+<text x="114" y="452" font-size="13" fill="#444">MobileNetV2-based eye-state classification, threshold evaluation and severity rating</text>
+<rect x="114" y="464" width="142" height="26" fill="#ffffff" stroke="#888"/>
+<text x="126" y="482" font-size="12.5" fill="#222">Drowsiness model</text>
+<rect x="268.4" y="464" width="150" height="26" fill="#ffffff" stroke="#888"/>
+<text x="280.4" y="482" font-size="12.5" fill="#222">Alcohol threshold</text>
+<rect x="430.2" y="464" width="135" height="26" fill="#ffffff" stroke="#888"/>
+<text x="442.2" y="482" font-size="12.5" fill="#222">Heartbeat check</text>
+<rect x="577.2" y="464" width="135" height="26" fill="#ffffff" stroke="#888"/>
+<text x="589.2" y="482" font-size="12.5" fill="#222">Severity rating</text>
+<rect x="90" y="526" width="1020" height="100" fill="#f5f5f5" stroke="#444" stroke-width="1.5"/>
+<text x="60" y="584.0" font-size="22" font-weight="700" fill="#222" text-anchor="middle">02</text>
+<text x="114" y="554" font-size="16" font-weight="700" fill="#111">Embedded Control Layer</text>
+<text x="114" y="576" font-size="13" fill="#444">Microcontroller boards that read inputs, run safety logic and drive outputs</text>
+<rect x="114" y="588" width="105" height="26" fill="#ffffff" stroke="#888"/>
+<text x="126" y="606" font-size="12.5" fill="#222">Arduino UNO</text>
+<rect x="231.4" y="588" width="150" height="26" fill="#ffffff" stroke="#888"/>
+<text x="243.4" y="606" font-size="12.5" fill="#222">NodeMCU (ESP8266)</text>
+<rect x="90" y="650" width="1020" height="100" fill="#f5f5f5" stroke="#444" stroke-width="1.5"/>
+<text x="60" y="708.0" font-size="22" font-weight="700" fill="#222" text-anchor="middle">01</text>
+<text x="114" y="678" font-size="16" font-weight="700" fill="#111">Perception and Input Layer</text>
+<text x="114" y="700" font-size="13" fill="#444">Sensors that capture driver identity, driver state and vehicle surroundings</text>
+<rect x="114" y="712" width="105" height="26" fill="#ffffff" stroke="#888"/>
+<text x="126" y="730" font-size="12.5" fill="#222">RFID reader</text>
+<rect x="231.4" y="712" width="68" height="26" fill="#ffffff" stroke="#888"/>
+<text x="243.4" y="730" font-size="12.5" fill="#222">Camera</text>
+<rect x="311.8" y="712" width="165" height="26" fill="#ffffff" stroke="#888"/>
+<text x="323.8" y="730" font-size="12.5" fill="#222">MQ-3 alcohol sensor</text>
+<rect x="488.4" y="712" width="142" height="26" fill="#ffffff" stroke="#888"/>
+<text x="500.4" y="730" font-size="12.5" fill="#222">Heartbeat sensor</text>
+<rect x="642.8" y="712" width="187" height="26" fill="#ffffff" stroke="#888"/>
+<text x="654.8" y="730" font-size="12.5" fill="#222">Gas / obstacle / speed</text>
+<line x1="600.0" y1="154" x2="600.0" y2="130" stroke="#444" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="600.0" y1="278" x2="600.0" y2="254" stroke="#444" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="600.0" y1="402" x2="600.0" y2="378" stroke="#444" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="600.0" y1="526" x2="600.0" y2="502" stroke="#444" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="600.0" y1="650" x2="600.0" y2="626" stroke="#444" stroke-width="1.5" marker-end="url(#ah)"/>
+</g></svg>
