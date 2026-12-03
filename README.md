@@ -83,40 +83,9 @@ The system is organised into six layers. Sensor data moves upward from the perce
 
 ## System Workflow
 
-### Project flowchart
-
 <div align="center">
 <img src="assets/system_workflow_flowchart.png" alt="System workflow flowchart" width="70%">
 </div>
-
-### Editable workflow (Mermaid)
-
-```mermaid
-flowchart TD
-    A([Start]) --> B[Driver scans RFID card]
-    B --> C{RFID authorized?}
-    C -- No --> D[Door stays locked<br/>Administrator notified]
-    D --> B
-    C -- Yes --> E[Door unlocks; system activation<br/>Sensors, cameras, controller, L298N, actuators, buzzer]
-    E --> F[Continuous monitoring<br/>Driver: alcohol, drowsiness, heartbeat<br/>Vehicle: gas, obstacles, speed, front/rear view]
-    F --> G[AI risk analysis and decision<br/>Severity rating]
-    G --> H{Alcohol detected?}
-    G --> I{Eyes closed 2-3 s?}
-    G --> J{Abnormal heartbeat?}
-    H -- Yes --> K[Alcohol response<br/>Above threshold: admin notified<br/>Moderate: speed limited<br/>Very high: admin control]
-    I -- Yes --> L[Drowsiness response<br/>2-3 s: buzzer sounds<br/>Eyes reopen: continue normally<br/>Eyes stay closed: admin control]
-    J -- Yes --> M[Heartbeat response<br/>Alert raised; administrator notified]
-    H -- No --> N[Apply safety action<br/>Alert, limit speed, admin control]
-    I -- No --> N
-    J -- No --> N
-    K --> N
-    L --> N
-    M --> N
-    N --> O[Upload data and alerts to cloud<br/>Dashboard shows live status]
-    O --> P{Trip continues?}
-    P -- Yes --> F
-    P -- No --> Q([End])
-```
 
 ## Safety Response Matrix
 
